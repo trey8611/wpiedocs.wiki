@@ -1,0 +1,1 @@
+Official documentation can be found here: [http://www.wpallimport.com/documentation/](http://www.wpallimport.com/documentation/).
